@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pictures</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            background: #fdfaf5;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        h1 {
+            color: #01097a;
+            font-size: 2.8rem;
+            margin-bottom: 40px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .gallery img {
+            max-width: 500px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(1,9,122,0.12);
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.04);
+        }
+        .back {
+            display: inline-block;
+            margin-top: 50px;
+            font-size: 1.3rem;
+            color: #b8860b;
+            text-decoration: none;
+        }
+        .back:hover {
+            color: #8b6914;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Pictures</h1>
+    <div class="gallery">
+       
+        <img src="shilpa123.jpg" alt="Shilpa">
+    </div>
+    <a class="back" href="index.html">← Back to Main Page</a>
+</body>
+</html>
